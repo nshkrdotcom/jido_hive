@@ -223,7 +223,7 @@ Observed live behavior on 2026-04-08:
    - export the token as `NOTION_TOKEN`
    - do not use `NOTION_OAUTH_ACCESS_TOKEN` as the default manual-install token
 3. Reload your shell:
-   - `source ~/.bash/bash_secrets`
+   - Load the required credentials from your secret store.
 4. Start and complete the server-backed installs:
    - `setup/hive --prod start-install github --subject alice`
    - `setup/hive --prod complete-install <install-id> --subject alice --access-token "$GITHUB_TOKEN"`
