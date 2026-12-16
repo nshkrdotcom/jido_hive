@@ -56,7 +56,7 @@ Also read the nearest package-local `AGENTS.md` before editing inside:
 - `jido_hive_server/AGENTS.md`
 - `jido_hive_web/AGENTS.md`
 
-Deep-dive notes may live under `~/jb/docs/...`, but repo docs must stay
+Keep investigation notes outside the repository. Repo docs must stay
 self-contained and must not use absolute filesystem paths.
 
 ## Setup
@@ -250,8 +250,7 @@ Blitz checkout only in an explicit Blitz-development branch.
 
 - Repo docs must use repo-relative links and paths.
 - Do not put absolute filesystem paths in repo docs.
-- Put machine-specific investigation notes under `~/jb/docs/...`, not in repo
-  READMEs.
+- Keep machine-specific investigation notes out of repository READMEs.
 
 ## Deployment
 
